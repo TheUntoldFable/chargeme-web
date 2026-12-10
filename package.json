@@ -25,5 +25,8 @@
     "eslint-config-next": "15.5.18",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "simple-swizzle": "0.2.4"
   }
 }
