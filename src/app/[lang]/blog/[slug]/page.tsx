@@ -7,6 +7,9 @@ import { BLOG_UI } from "@/content/blog/ui";
 import { TAG_LABELS } from "@/content/blog/tags";
 import { formatPostDate } from "@/components/blog/formatDate";
 import ShareButtons from "@/components/blog/ShareButtons";
+import { SiteFooter, SiteHeader } from "@/components/landing/SiteChrome";
+import { KEYWORD_PAGE } from "@/content/seo/pages";
+import { PRICE_EUR, keywordPagePath } from "@/lib/site";
 
 const siteUrl = "https://chargem3.com";
 const PAGE_PATH = (lang: LanguageCode, slug: string) =>
@@ -135,6 +138,7 @@ export default async function BlogPostPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <SiteHeader />
       <article className="mx-auto max-w-3xl px-6 py-16">
         <p className="mb-6 text-sm">
           <Link
@@ -183,6 +187,23 @@ export default async function BlogPostPage({
           </section>
         ))}
 
+        <aside className="mt-10 rounded-xl border border-yellow-400/30 bg-yellow-400/5 p-5">
+          <p className="leading-relaxed text-gray-300">
+            {lang === "bg" ? "Търсите " : "Looking for a "}
+            <Link
+              href={keywordPagePath(lang)}
+              className="font-semibold text-yellow-400 hover:underline"
+            >
+              {lang === "bg"
+                ? "дигитално меню за ресторант"
+                : "digital menu for your restaurant"}
+            </Link>
+            {lang === "bg"
+              ? `? ${KEYWORD_PAGE.bg.breadcrumb} с QR код от ChargeM3 — ${PRICE_EUR} € на месец, първите 30 дни безплатно.`
+              : `? ChargeM3 QR digital menus cost €${PRICE_EUR} per month, with the first 30 days free.`}
+          </p>
+        </aside>
+
         <section className="mt-10">
           <h2 className="mb-4 text-2xl font-semibold">{ui.faqHeading}</h2>
           <div className="space-y-6">
@@ -212,7 +233,7 @@ export default async function BlogPostPage({
               {ui.ctaDemo}
             </Link>
             <Link
-              href={`/${lang}#pricing`}
+              href={`/${lang}/pricing`}
               className="inline-block rounded border border-yellow-400 px-5 py-2 font-semibold text-yellow-400 transition hover:bg-yellow-400/10"
             >
               {ui.ctaPricing}
@@ -271,6 +292,7 @@ export default async function BlogPostPage({
           </Link>
         </p>
       </article>
+      <SiteFooter />
     </main>
   );
 }

@@ -1,8 +1,19 @@
 # ChargeM3
 
-ChargeM3 is a QR-powered digital menu and ordering platform for restaurants.
-Guests scan a QR code at the table to browse the menu, customize and place
-orders, and pay securely from their phones — no app installation required.
+ChargeM3 is a QR-powered digital menu (дигитално меню) and ordering platform
+for restaurants, cafés, bars and hotels, based in Sofia, Bulgaria. Guests scan
+a QR code at the table to browse the menu, customize and place orders, and pay
+securely from their phones — no app installation required.
+
+## Pricing
+
+- €49 per month before VAT (49 € на месец без ДДС)
+- First 30 days free, no credit card required
+- No installation fee
+- 15% off with a 2-year contract
+- One all-in-one plan: unlimited workstations, mobile apps for statistics and
+  for taking orders, cloud backup, automatic updates, 24/7 support, staff
+  training, product catalog setup guidance, remote access
 
 ## Main Services
 
@@ -16,11 +27,15 @@ orders, and pay securely from their phones — no app installation required.
 
 ## Important Pages
 
-- https://chargem3.com/en — product overview, features, pricing, FAQ, demo booking (English)
-- https://chargem3.com/bg — same content in Bulgarian
+- https://chargem3.com/en — product overview (English)
+- https://chargem3.com/bg — product overview (Bulgarian)
+- https://chargem3.com/en/digital-menu — digital menu for restaurants
+- https://chargem3.com/bg/digitalno-menu — дигитално меню за ресторант
+- https://chargem3.com/en/pricing and https://chargem3.com/bg/pricing — pricing
+- https://chargem3.com/en/faq and https://chargem3.com/bg/faq — FAQ
+- https://chargem3.com/en/blog and https://chargem3.com/bg/blog — guides
 
-## Summary
+## Contact
 
-ChargeM3 helps restaurants modernize their menu experience, reduce ordering
-errors, speed up service, and improve customer experience through QR-based
-digital ordering and restaurant management tools.
+- Email: chargem3info@gmail.com
+- Phone: +359 88 401 1730

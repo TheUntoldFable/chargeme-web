@@ -4,6 +4,7 @@
     "howItWorks": "HOW IT WORKS",
     "pricing": "PRICING",
     "faq": "FAQ",
+    "blog": "BLOG",
     "demo": "DEMO",
     "booking": "BOOK A MEETING",
     "languageAria": "Change language"
@@ -16,9 +17,9 @@
   },
   "hero": {
     "badge": "Scan. Order. Pay.",
-    "titleLead": "The Future of ",
-    "titleHighlight": "Restaurant Menus",
-    "subtitle": "A modern QR-powered dining experience. Let guests browse, customize, and pay securely from their phones—no app required.",
+    "titleLead": "QR Digital Menu & Ordering for ",
+    "titleHighlight": "Restaurants",
+    "subtitle": "A modern QR-powered digital menu for restaurants, cafés and bars. Guests scan, browse, order and pay from their phones—no app required. €49/month, first 30 days free.",
     "viewDemo": "View Demo"
   },
   "features": {
@@ -57,7 +58,9 @@
         "title": "Multi-language Support",
         "desc": "Serve guests in their language with effortless switching."
       }
-    }
+    },
+    "learnMoreLead": "New to digital menus?",
+    "learnMoreLink": "See how a digital menu for restaurants works →"
   },
   "howItWorks": {
     "titleLead": "How It ",
@@ -113,7 +116,7 @@
     "items": [
       {
         "question": "How much does it cost?",
-        "answer": "€60 per month (before VAT), with no installation fee. Your first 30 days are completely free and no credit card is required to get started."
+        "answer": "€49 per month (before VAT), with no installation fee. Your first 30 days are completely free and no credit card is required to get started."
       },
       {
         "question": "Is there really a free trial?",
@@ -190,6 +193,25 @@
   },
   "footer": {
     "blurb": "Revolutionizing restaurant experiences with smart digital menu solutions.",
+    "priceLine": "€49 / month · first 30 days free",
+    "location": "Sofia, Bulgaria",
+    "product": {
+      "title": "Product",
+      "digitalMenu": "Digital menu for restaurants",
+      "pricing": "Pricing — €49/month",
+      "faq": "FAQ",
+      "blog": "Blog"
+    },
+    "guides": {
+      "title": "Guides",
+      "items": {
+        "what-is-a-qr-digital-menu": "What is a QR digital menu?",
+        "how-to-create-a-digital-menu": "How to create a digital menu",
+        "best-digital-menu-systems-buyers-guide": "Best digital menu systems",
+        "digital-menu-hidden-costs": "Digital menu costs explained",
+        "digital-menus-vs-printed-menus": "Digital vs printed menus"
+      }
+    },
     "quickLinks": {
       "title": "Quick Links",
       "features": "Features",
@@ -200,7 +222,7 @@
       "booking": "Book a Meeting",
       "blog": "Blog"
     },
-    "copyright": "© 2024 Charge me. All rights reserved."
+    "copyright": "© {{year}} ChargeM3. All rights reserved."
   },
   "cookieBanner": {
     "title": "We value your privacy",

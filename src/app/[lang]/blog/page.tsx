@@ -4,6 +4,7 @@ import { isLanguageCode, type LanguageCode } from "@/i18n/languages";
 import { getAllPosts } from "@/content/blog";
 import { BLOG_UI } from "@/content/blog/ui";
 import BlogIndex from "@/components/blog/BlogIndex";
+import { SiteFooter, SiteHeader } from "@/components/landing/SiteChrome";
 
 const siteUrl = "https://chargem3.com";
 const PAGE_PATH = (lang: LanguageCode) => `/${lang}/blog`;
@@ -95,6 +96,7 @@ export default async function BlogIndexPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <SiteHeader />
       <div className="mx-auto max-w-4xl px-6 py-16">
         <p className="mb-6 text-sm">
           <Link href={`/${lang}`} className="text-yellow-400 hover:underline">
@@ -111,6 +113,7 @@ export default async function BlogIndexPage({
 
         <BlogIndex lang={lang} posts={posts} />
       </div>
+      <SiteFooter />
     </main>
   );
 }

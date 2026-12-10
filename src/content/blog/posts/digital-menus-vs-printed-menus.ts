@@ -36,7 +36,7 @@ const post: BlogPost = {
           heading: "Cost: reprinting versus a monthly subscription",
           paragraphs: [
             "Printed menus look cheap because the cost is spread out: design, printing, lamination or binding, replacing worn copies, and a fresh print run each time prices or dishes change. Restaurants that update prices or seasonal items often may find this adds up, though the exact amount depends on your print quality and how frequently you change things.",
-            "A digital menu replaces most of that reprinting with a fixed subscription. ChargeM3, for example, costs €60 per month before VAT, with no installation fee and the first 30 days completely free. It includes easy menu updates, automatic cloud backup and 24/7 support. Whether that is cheaper than paper depends on your own print costs, so add up a full year of printing and compare rather than assuming.",
+            "A digital menu replaces most of that reprinting with a fixed subscription. ChargeM3, for example, costs €49 per month before VAT, with no installation fee and the first 30 days completely free. It includes easy menu updates, automatic cloud backup and 24/7 support. Whether that is cheaper than paper depends on your own print costs, so add up a full year of printing and compare rather than assuming.",
             "Digital is not effort-free either. Someone has to keep the menu accurate, and staff need to be comfortable helping guests who struggle with the code.",
           ],
         },
@@ -71,7 +71,7 @@ const post: BlogPost = {
         {
           question: "Is a digital menu cheaper than printing menus?",
           answer:
-            "It depends on how much you currently spend on design, printing and reprinting. ChargeM3 costs €60 per month before VAT with no installation fee and a completely free 30-day trial, so compare that with your real yearly print costs.",
+            "It depends on how much you currently spend on design, printing and reprinting. ChargeM3 costs €49 per month before VAT with no installation fee and a completely free 30-day trial, so compare that with your real yearly print costs.",
         },
         {
           question: "What happens if a guest has no signal or the wifi is down?",
@@ -116,7 +116,7 @@ const post: BlogPost = {
           heading: "Разходи: препечатване срещу месечен абонамент",
           paragraphs: [
             "Печатните менюта изглеждат евтини, защото разходът е разпръснат: дизайн, печат, ламиниране или подвързване, подмяна на износените екземпляри и нов тираж всеки път, когато се променят цените или ястията. Ресторантите, които често обновяват цени или сезонни артикули, може да установят, че сумата натежава, макар точният размер да зависи от качеството на печата и от честотата на промените.",
-            "Дигиталното меню заменя голяма част от препечатването с фиксиран абонамент. ChargeM3, например, струва 60 евро на месец без ДДС, без такса за инсталация и с напълно безплатен 30-дневен период. Включва лесни промени в менюто, автоматичен облачен бекъп и поддръжка 24/7. Дали това излиза по-евтино от хартията, зависи от вашите собствени разходи за печат, затова съберете печата за цяла година и сравнете, вместо да предполагате.",
+            "Дигиталното меню заменя голяма част от препечатването с фиксиран абонамент. ChargeM3, например, струва 49 евро на месец без ДДС, без такса за инсталация и с напълно безплатен 30-дневен период. Включва лесни промени в менюто, автоматичен облачен бекъп и поддръжка 24/7. Дали това излиза по-евтино от хартията, зависи от вашите собствени разходи за печат, затова съберете печата за цяла година и сравнете, вместо да предполагате.",
             "Дигиталното също не е без усилие. Някой трябва да поддържа менюто точно, а персоналът трябва да се чувства уверено, когато помага на гости, които се затрудняват с кода.",
           ],
         },
@@ -151,7 +151,7 @@ const post: BlogPost = {
         {
           question: "По-евтино ли е дигиталното меню от печатането на менюта?",
           answer:
-            "Зависи колко харчите сега за дизайн, печат и препечатване. ChargeM3 струва 60 евро на месец без ДДС, без такса за инсталация и с напълно безплатен 30-дневен период, така че сравнете това с реалните си годишни разходи за печат.",
+            "Зависи колко харчите сега за дизайн, печат и препечатване. ChargeM3 струва 49 евро на месец без ДДС, без такса за инсталация и с напълно безплатен 30-дневен период, така че сравнете това с реалните си годишни разходи за печат.",
         },
         {
           question: "Какво става, ако гостът няма сигнал или wifi мрежата не работи?",

@@ -54,7 +54,7 @@ const post: BlogPost = {
         {
           heading: "What it costs and how to try it without risk",
           paragraphs: [
-            "ChargeM3 costs €60 per month before VAT, with no installation fee. The first 30 days are completely free and no credit card is required to start, so you can run real services and decide with real experience. Restaurants that sign a 2-year contract receive a 15% discount.",
+            "ChargeM3 costs €49 per month before VAT, with no installation fee. The first 30 days are completely free and no credit card is required to start, so you can run real services and decide with real experience. Restaurants that sign a 2-year contract receive a 15% discount.",
             "The plan includes unlimited connected workstations, staff training, guidance for the product catalog, 24/7 support, automatic updates and automatic cloud backup. If you have questions before starting, you can reach us at chargem3info@gmail.com or +359 88 401 1730.",
           ],
         },
@@ -73,7 +73,7 @@ const post: BlogPost = {
         {
           question: "How much does it cost to get started?",
           answer:
-            "Starting is free: the first 30 days are completely free, no credit card is required, and there is no installation fee. After that the plan costs €60 per month before VAT, and a 2-year contract gets a 15% discount.",
+            "Starting is free: the first 30 days are completely free, no credit card is required, and there is no installation fee. After that the plan costs €49 per month before VAT, and a 2-year contract gets a 15% discount.",
         },
         {
           question: "What if something goes wrong during a busy evening?",
@@ -136,7 +136,7 @@ const post: BlogPost = {
         {
           heading: "Колко струва и как да го изпробвате без риск",
           paragraphs: [
-            "ChargeM3 струва 60 евро на месец без ДДС, без такса за инсталация. Първите 30 дни са напълно безплатни и не се изисква кредитна карта, за да започнете, така че можете да проведете истински смени и да решите на базата на реален опит. Ресторанти, които сключат 2-годишен договор, получават 15% отстъпка.",
+            "ChargeM3 струва 49 евро на месец без ДДС, без такса за инсталация. Първите 30 дни са напълно безплатни и не се изисква кредитна карта, за да започнете, така че можете да проведете истински смени и да решите на базата на реален опит. Ресторанти, които сключат 2-годишен договор, получават 15% отстъпка.",
             "Планът включва неограничен брой свързани работни станции, обучение на персонала, помощ при настройката на продуктовия каталог, поддръжка 24/7, автоматични обновявания и автоматичен облачен бекъп. Ако имате въпроси преди да започнете, свържете се с нас на chargem3info@gmail.com или +359 88 401 1730.",
           ],
         },
@@ -155,7 +155,7 @@ const post: BlogPost = {
         {
           question: "Колко струва да започна?",
           answer:
-            "Стартът е безплатен: първите 30 дни са напълно безплатни, не се изисква кредитна карта и няма такса за инсталация. След това планът струва 60 евро на месец без ДДС, а 2-годишният договор носи 15% отстъпка.",
+            "Стартът е безплатен: първите 30 дни са напълно безплатни, не се изисква кредитна карта и няма такса за инсталация. След това планът струва 49 евро на месец без ДДС, а 2-годишният договор носи 15% отстъпка.",
         },
         {
           question: "Какво да правя, ако нещо се обърка в натоварена вечер?",
