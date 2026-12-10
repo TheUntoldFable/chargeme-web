@@ -198,6 +198,7 @@
     "product": {
       "title": "Product",
       "digitalMenu": "Digital menu for restaurants",
+      "catalog": "Digital business catalog",
       "pricing": "Pricing — €49/month",
       "faq": "FAQ",
       "blog": "Blog"

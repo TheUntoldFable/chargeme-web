@@ -10,6 +10,7 @@ import {
   CONTACT_PHONE,
   CONTACT_PHONE_DISPLAY,
   keywordPagePath,
+  landingPath,
 } from "@/lib/site";
 import type { LanguageCode } from "@/i18n/languages";
 
@@ -189,6 +190,11 @@ export function SiteFooter() {
               <li>
                 <Link href={keywordPagePath(lang)} className={linkClass}>
                   {t("footer.product.digitalMenu")}
+                </Link>
+              </li>
+              <li>
+                <Link href={landingPath("catalog", lang)} className={linkClass}>
+                  {t("footer.product.catalog")}
                 </Link>
               </li>
               <li>

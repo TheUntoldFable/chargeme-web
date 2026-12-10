@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { isLanguageCode, type LanguageCode } from "@/i18n/languages";
-import { KEYWORD_PAGE } from "@/content/seo/pages";
+import { isLanguageCode } from "@/i18n/languages";
+import { KEYWORD_PAGES } from "@/content/seo/pages";
 import {
-  KEYWORD_PAGE_SLUG,
+  LANDING_KEYS,
+  LANDING_SLUGS,
   PRICE_EUR,
   SITE_NAME,
   SITE_URL,
-  keywordPagePath,
+  landingKeyForSlug,
+  landingPath,
+  type LandingKey,
 } from "@/lib/site";
 import { SiteFooter, SiteHeader } from "@/components/landing/SiteChrome";
 import { PricingSection } from "@/components/landing/LandingPage";
@@ -22,8 +25,9 @@ import {
   faqJsonLd,
 } from "@/components/seo/SeoBlocks";
 
-// One keyword landing page per language, each on its own localized slug:
-// /bg/digitalno-menu and /en/digital-menu. Any other slug is a 404.
+// Keyword landing pages, each on a localized slug per language:
+// /bg/digitalno-menu, /en/digital-menu, /bg/biznes-katalog,
+// /en/business-catalog. Any other slug is a 404.
 export const dynamicParams = false;
 
 export function generateStaticParams({
@@ -32,15 +36,14 @@ export function generateStaticParams({
   params: { lang: string };
 }) {
   const lang = isLanguageCode(params.lang) ? params.lang : "en";
-  return [{ landing: KEYWORD_PAGE_SLUG[lang] }];
+  return LANDING_KEYS.map((key) => ({ landing: LANDING_SLUGS[key][lang] }));
 }
 
 async function resolve(params: Promise<{ lang: string; landing: string }>) {
   const { lang, landing } = await params;
-  if (!isLanguageCode(lang) || KEYWORD_PAGE_SLUG[lang] !== landing) {
-    return null;
-  }
-  return lang;
+  if (!isLanguageCode(lang)) return null;
+  const key = landingKeyForSlug(lang, landing);
+  return key ? { lang, key } : null;
 }
 
 export async function generateMetadata({
@@ -48,10 +51,11 @@ export async function generateMetadata({
 }: {
   params: Promise<{ lang: string; landing: string }>;
 }): Promise<Metadata> {
-  const lang = await resolve(params);
-  if (!lang) return {};
-  const c = KEYWORD_PAGE[lang];
-  const path = keywordPagePath(lang);
+  const page = await resolve(params);
+  if (!page) return {};
+  const { lang, key } = page;
+  const c = KEYWORD_PAGES[key][lang];
+  const path = landingPath(key, lang);
 
   return {
     title: c.metaTitle,
@@ -60,9 +64,9 @@ export async function generateMetadata({
     alternates: {
       canonical: path,
       languages: {
-        en: keywordPagePath("en"),
-        bg: keywordPagePath("bg"),
-        "x-default": keywordPagePath("en"),
+        en: landingPath(key, "en"),
+        bg: landingPath(key, "bg"),
+        "x-default": landingPath(key, "en"),
       },
     },
     openGraph: {
@@ -82,10 +86,13 @@ export default async function KeywordLandingPage({
 }: {
   params: Promise<{ lang: string; landing: string }>;
 }) {
-  const lang = await resolve(params);
-  if (!lang) notFound();
-  const c = KEYWORD_PAGE[lang];
-  const path = keywordPagePath(lang);
+  const page = await resolve(params);
+  if (!page) notFound();
+  const { lang, key } = page;
+  const c = KEYWORD_PAGES[key][lang];
+  const path = landingPath(key, lang);
+  const otherKey: LandingKey = key === "menu" ? "catalog" : "menu";
+  const other = KEYWORD_PAGES[otherKey][lang];
   const url = `${SITE_URL}${path}`;
 
   const jsonLd = {
@@ -158,6 +165,16 @@ export default async function KeywordLandingPage({
 
       <article className="mx-auto max-w-4xl px-6 pb-8">
         <ContentSections sections={c.sections} />
+        <p className="mt-10 rounded-xl border border-white/10 bg-white/5 p-5 text-gray-300">
+          {c.crossLinkLead}{" "}
+          <Link
+            href={landingPath(otherKey, lang)}
+            className="font-semibold text-yellow-400 hover:underline"
+          >
+            {other.breadcrumb.toLowerCase()}
+          </Link>
+          .
+        </p>
       </article>
 
       <PricingSection demoHref={`/${lang}#demo`} />
@@ -165,7 +182,7 @@ export default async function KeywordLandingPage({
       <div className="mx-auto max-w-4xl px-6 pb-20">
         <StaticFaq heading={c.faqHeading} faq={c.faq} />
         <RelatedPosts
-          lang={lang as LanguageCode}
+          lang={lang}
           heading={c.relatedHeading}
           slugs={c.relatedSlugs}
         />

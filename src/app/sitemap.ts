@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { LANGUAGES } from "@/i18n/languages";
 import { getAllPosts } from "@/content/blog";
-import { SITE_URL, KEYWORD_PAGE_SLUG } from "@/lib/site";
+import { LANDING_KEYS, SITE_URL, landingPath } from "@/lib/site";
+import type { LanguageCode } from "@/i18n/languages";
 
 const siteUrl = SITE_URL;
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
@@ -21,13 +22,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     alternates: alternatesFor((lang) => `/${lang}`),
   }));
 
-  const keywordPages = LANGUAGES.map((l) => ({
-    url: `${siteUrl}/${l.code}/${KEYWORD_PAGE_SLUG[l.code]}`,
-    lastModified: BUILD_DATE,
-    changeFrequency: "weekly" as const,
-    priority: 0.95,
-    alternates: alternatesFor((lang) => `/${lang}/${KEYWORD_PAGE_SLUG[lang as keyof typeof KEYWORD_PAGE_SLUG]}`),
-  }));
+  const keywordPages = LANDING_KEYS.flatMap((key) =>
+    LANGUAGES.map((l) => ({
+      url: `${siteUrl}${landingPath(key, l.code)}`,
+      lastModified: BUILD_DATE,
+      changeFrequency: "weekly" as const,
+      priority: key === "menu" ? 0.95 : 0.85,
+      alternates: alternatesFor((lang) =>
+        landingPath(key, lang as LanguageCode),
+      ),
+    })),
+  );
 
   const productPages = ["pricing", "faq"].flatMap((page) =>
     LANGUAGES.map((l) => ({

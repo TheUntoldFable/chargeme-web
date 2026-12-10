@@ -4,7 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useTranslation } from "react-i18next";
 
 import { LANGUAGES, type LanguageCode } from "./config";
-import { KEYWORD_PAGE_SLUG } from "@/lib/site";
+import { landingKeyForSlug, landingPath } from "@/lib/site";
 
 export default function LanguageSwitcher() {
   const { t, i18n } = useTranslation();
@@ -13,12 +13,12 @@ export default function LanguageSwitcher() {
   const current = i18n.resolvedLanguage ?? i18n.language;
 
   const switchTo = (code: LanguageCode) => {
-    let rest = pathname.replace(/^\/(en|bg)(?=\/|$)/, "");
+    const rest = pathname.replace(/^\/(en|bg)(?=\/|$)/, "");
     // Keyword landing pages use a different slug per language.
-    if (Object.values(KEYWORD_PAGE_SLUG).some((s) => rest === `/${s}`)) {
-      rest = `/${KEYWORD_PAGE_SLUG[code]}`;
-    }
-    router.push(`/${code}${rest}`, { scroll: false });
+    const from: LanguageCode = /^\/bg(\/|$)/.test(pathname) ? "bg" : "en";
+    const landing = landingKeyForSlug(from, rest.slice(1));
+    const target = landing ? landingPath(landing, code) : `/${code}${rest}`;
+    router.push(target, { scroll: false });
   };
 
   return (

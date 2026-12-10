@@ -27,6 +27,8 @@ export type KeywordPageContent = {
   relatedHeading: string;
   relatedSlugs: string[];
   breadcrumb: string;
+  /** Lead-in for the link to the other landing page ("Not a restaurant?"). */
+  crossLinkLead: string;
 };
 
 export const KEYWORD_PAGE: Record<LanguageCode, KeywordPageContent> = {
@@ -151,6 +153,7 @@ export const KEYWORD_PAGE: Record<LanguageCode, KeywordPageContent> = {
       "are-qr-code-menus-worth-it-for-small-restaurants",
     ],
     breadcrumb: "Дигитално меню",
+    crossLinkLead: "Не сте ресторант? Същата платформа работи и като",
   },
   en: {
     metaTitle: "Digital Menu for Restaurants with QR Code — €49/month",
@@ -272,7 +275,228 @@ export const KEYWORD_PAGE: Record<LanguageCode, KeywordPageContent> = {
       "are-qr-code-menus-worth-it-for-small-restaurants",
     ],
     breadcrumb: "Digital menu",
+    crossLinkLead: "Not a restaurant? The same platform also works as a",
   },
+};
+
+export const CATALOG_PAGE: Record<LanguageCode, KeywordPageContent> = {
+  bg: {
+    metaTitle: "Дигитален бизнес каталог с QR код — 49 €/месец",
+    metaDescription:
+      "Дигитален бизнес каталог с QR код за магазини, салони, хотели и услуги. Клиентите сканират и разглеждат продукти и цени от телефона си. 49 € на месец, 30 дни безплатно.",
+    keywords: [
+      "бизнес каталог",
+      "дигитален каталог",
+      "онлайн каталог",
+      "каталог с QR код",
+      "дигитален продуктов каталог",
+      "електронен каталог",
+      "QR каталог",
+    ],
+    eyebrow: "Бизнес каталог · Продуктов каталог · QR код",
+    h1: "Дигитален бизнес каталог с QR код",
+    lead: "Превърнете продуктите и услугите си в дигитален каталог, който клиентите отварят със сканиране на QR код. Цени, описания и наличност винаги актуални — без печат, без приложение и без технически познания. 49 € на месец, първите 30 дни безплатно.",
+    primaryCta: "Заявете безплатно демо",
+    secondaryCta: "Вижте цените",
+    sections: [
+      {
+        heading: "Какво е дигитален бизнес каталог?",
+        paragraphs: [
+          "Дигиталният бизнес каталог е списъкът с вашите продукти или услуги, публикуван като уеб страница с QR код. Клиентът сканира кода с камерата на телефона и каталогът се отваря веднага в браузъра — с категории, описания и цени, в цветовете на вашия бранд.",
+          "За разлика от печатна брошура или PDF, дигиталният каталог се променя за секунди: нова цена, нов продукт или изчерпан артикул се виждат от всички клиенти веднага.",
+        ],
+      },
+      {
+        heading: "За кои бизнеси е подходящ",
+        paragraphs: [
+          "Всеки бизнес, който показва продукти или услуги с цени на място, може да използва дигитален каталог вместо хартия:",
+        ],
+        bullets: [
+          "Магазини и бутици — продуктов каталог с цени на витрината или на касата",
+          "Салони за красота, СПА и фитнес — ценоразпис на услугите",
+          "Хотели и къщи за гости — каталог с услуги, room service и допълнителни удобства",
+          "Кафенета, барове и пекарни — асортимент, който се сменя всеки ден",
+          "Събития, изложения и щандове — каталог, който посетителите отнасят в телефона си",
+        ],
+      },
+      {
+        heading: "Как работи",
+        paragraphs: [
+          "Въвеждате продуктите си веднъж, а ние ви помагаме с настройката на каталога. След това:",
+        ],
+        bullets: [
+          "Поставяте QR кода на витрината, на щанда, на масата или в рекламните си материали.",
+          "Клиентът сканира кода и разглежда каталога на телефона си, без да сваля приложение.",
+          "Вие променяте цени, описания и наличност по всяко време — промените излизат веднага.",
+        ],
+      },
+      {
+        heading: "Какво получавате",
+        paragraphs: [
+          "Каталогът работи на същата платформа като дигиталното меню на ChargeM3 и включва:",
+        ],
+        bullets: [
+          "Каталог с вашия бранд — цветове, шрифтове и лого",
+          "Промени в реално време и маркиране на изчерпани артикули",
+          "Каталог на няколко езика с превключване с едно докосване",
+          "Табло с анализи за интереса към продуктите",
+          "Мобилно приложение за наблюдение и статистика",
+          "Неограничен брой работни станции и автоматичен облачен бекъп",
+          "Помощ при настройка на продуктовия каталог, обучение и поддръжка 24/7",
+        ],
+      },
+      {
+        heading: "Колко струва дигиталният каталог?",
+        paragraphs: [
+          "Цената е 49 € на месец без ДДС, без такса за инсталация. Първите 30 дни са безплатни и не е нужна кредитна карта. При 2-годишен договор получавате 15% отстъпка.",
+        ],
+      },
+    ],
+    faqHeading: "Често задавани въпроси за дигиталния каталог",
+    faq: [
+      {
+        question: "Колко струва дигитален бизнес каталог?",
+        answer:
+          "ChargeM3 струва 49 € на месец без ДДС, без такса за инсталация. Първите 30 дни са безплатни, а при 2-годишен договор получавате 15% отстъпка.",
+      },
+      {
+        question: "Трябва ли клиентите да свалят приложение?",
+        answer:
+          "Не. Клиентите сканират QR кода с камерата на телефона и каталогът се отваря директно в браузъра.",
+      },
+      {
+        question: "Мога ли сам да сменям цените и продуктите?",
+        answer:
+          "Да. Добавяте, редактирате или премахвате продукти за минути и промените се виждат веднага.",
+      },
+      {
+        question: "Помагате ли с въвеждането на каталога?",
+        answer:
+          "Да. Включени са помощ при настройка на продуктовия каталог, обучение и поддръжка 24/7.",
+      },
+    ],
+    relatedHeading: "Полезни статии",
+    relatedSlugs: [
+      "change-your-digital-menu-in-real-time",
+      "multi-language-support-on-your-digital-menu",
+      "how-many-qr-codes-does-your-restaurant-need",
+      "keep-your-digital-menu-secure",
+    ],
+    breadcrumb: "Бизнес каталог",
+    crossLinkLead: "Имате ресторант или кафене? Вижте и нашето",
+  },
+  en: {
+    metaTitle: "Digital Business Catalog with QR Code — €49/month",
+    metaDescription:
+      "A QR code digital business catalog for shops, salons, hotels and services. Customers scan and browse your products and prices on their phones. €49/month, first 30 days free.",
+    keywords: [
+      "business catalog",
+      "digital catalog",
+      "online catalog",
+      "QR code catalog",
+      "digital product catalog",
+      "QR catalog",
+    ],
+    eyebrow: "Business catalog · Product catalog · QR code",
+    h1: "Digital Business Catalog with QR Code",
+    lead: "Turn your products and services into a digital catalog customers open by scanning a QR code. Prices, descriptions and availability always up to date — no printing, no app and no technical skills. €49 per month, first 30 days free.",
+    primaryCta: "Request a free demo",
+    secondaryCta: "See pricing",
+    sections: [
+      {
+        heading: "What is a digital business catalog?",
+        paragraphs: [
+          "A digital business catalog is your list of products or services published as a web page behind a QR code. Customers scan the code with their phone camera and the catalog opens instantly in the browser — with categories, descriptions and prices, in your brand colors.",
+          "Unlike a printed brochure or a PDF, a digital catalog changes in seconds: a new price, a new product or a sold-out item is visible to every customer right away.",
+        ],
+      },
+      {
+        heading: "Which businesses it suits",
+        paragraphs: [
+          "Any business that shows products or services with prices on site can use a digital catalog instead of paper:",
+        ],
+        bullets: [
+          "Shops and boutiques — a product catalog with prices at the window or the till",
+          "Beauty salons, spas and gyms — a service price list",
+          "Hotels and guest houses — a catalog of services, room service and extras",
+          "Cafés, bars and bakeries — a range that changes every day",
+          "Events, fairs and stands — a catalog visitors take away on their phone",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "You enter your products once, and we help you set up the catalog. Then:",
+        ],
+        bullets: [
+          "Place the QR code on your window, stand, table or marketing materials.",
+          "Customers scan it and browse the catalog on their phone, with no app download.",
+          "You change prices, descriptions and availability any time — updates go live instantly.",
+        ],
+      },
+      {
+        heading: "What you get",
+        paragraphs: [
+          "The catalog runs on the same platform as the ChargeM3 digital menu and includes:",
+        ],
+        bullets: [
+          "A branded catalog — your colors, fonts and logo",
+          "Real-time updates and sold-out marking",
+          "Multi-language catalogs with one-tap switching",
+          "An analytics dashboard showing interest in your products",
+          "A mobile app for monitoring and statistics",
+          "Unlimited workstations and automatic cloud backup",
+          "Catalog setup guidance, training and 24/7 support",
+        ],
+      },
+      {
+        heading: "How much does a digital catalog cost?",
+        paragraphs: [
+          "The price is €49 per month before VAT, with no installation fee. The first 30 days are free and no credit card is required. A 2-year contract gets you 15% off.",
+        ],
+      },
+    ],
+    faqHeading: "Digital catalog FAQ",
+    faq: [
+      {
+        question: "How much does a digital business catalog cost?",
+        answer:
+          "ChargeM3 costs €49 per month before VAT, with no installation fee. The first 30 days are free, and a 2-year contract gets you 15% off.",
+      },
+      {
+        question: "Do customers need to download an app?",
+        answer:
+          "No. Customers scan the QR code with their phone camera and the catalog opens straight in the browser.",
+      },
+      {
+        question: "Can I change prices and products myself?",
+        answer:
+          "Yes. Add, edit or remove products in minutes and the changes are visible immediately.",
+      },
+      {
+        question: "Do you help set up the catalog?",
+        answer:
+          "Yes. Catalog setup guidance, training and 24/7 support are included.",
+      },
+    ],
+    relatedHeading: "Helpful articles",
+    relatedSlugs: [
+      "change-your-digital-menu-in-real-time",
+      "multi-language-support-on-your-digital-menu",
+      "how-many-qr-codes-does-your-restaurant-need",
+      "keep-your-digital-menu-secure",
+    ],
+    breadcrumb: "Business catalog",
+    crossLinkLead: "Running a restaurant or café? See our",
+  },
+};
+
+export const KEYWORD_PAGES: Record<
+  "menu" | "catalog",
+  Record<LanguageCode, KeywordPageContent>
+> = {
+  menu: KEYWORD_PAGE,
+  catalog: CATALOG_PAGE,
 };
 
 export type SimplePageContent = {
