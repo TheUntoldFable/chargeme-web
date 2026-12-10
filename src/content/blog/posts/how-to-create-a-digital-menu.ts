@@ -77,7 +77,7 @@ const post: BlogPost = {
         {
           question: "How much does it cost to start with ChargeM3?",
           answer:
-            "ChargeM3 costs €60 per month before VAT, with no installation fee. The first 30 days are completely free and no credit card is required to start. Signing a 2-year contract gives a 15% discount on the monthly price.",
+            "ChargeM3 costs €49 per month before VAT, with no installation fee. The first 30 days are completely free and no credit card is required to start. Signing a 2-year contract gives a 15% discount on the monthly price.",
         },
         {
           question: "Can I change my digital menu after it goes live?",
@@ -158,7 +158,7 @@ const post: BlogPost = {
         {
           question: "Колко струва стартирането с ChargeM3?",
           answer:
-            "ChargeM3 струва 60 евро на месец без ДДС, без такса за инсталация. Първите 30 дни са напълно безплатни и не е нужна кредитна карта, за да започнете. При 2-годишен договор има 15% отстъпка от месечната цена.",
+            "ChargeM3 струва 49 евро на месец без ДДС, без такса за инсталация. Първите 30 дни са напълно безплатни и не е нужна кредитна карта, за да започнете. При 2-годишен договор има 15% отстъпка от месечната цена.",
         },
         {
           question: "Мога ли да променям дигиталното меню, след като е пуснато?",

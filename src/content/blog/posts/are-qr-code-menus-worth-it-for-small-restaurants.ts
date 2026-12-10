@@ -20,7 +20,7 @@ const post: BlogPost = {
           heading: "What a QR code menu really costs",
           paragraphs: [
             "The cost falls into three groups: the subscription, the codes and stands on your tables, and the time you spend on setup. Some providers also charge an installation fee or per-device fees, so ask exactly what is included before you compare offers.",
-            "For reference, ChargeM3 is €60 per month before VAT, which is €720 per year before VAT. There is no installation fee, the first 30 days are completely free, and no credit card is required to start. A 2-year contract brings a 15% discount on the monthly price.",
+            "For reference, ChargeM3 is €49 per month before VAT, which is €588 per year before VAT. There is no installation fee, the first 30 days are completely free, and no credit card is required to start. A 2-year contract brings a 15% discount on the monthly price.",
             "That fee covers unlimited connected workstations, mobile apps for monitoring and for taking orders, automatic cloud backup, automatic updates, 24/7 support, staff training and product catalog setup guidance. Add the small one-off extras, such as printing QR cards or buying stands, and an hour or two of your own time.",
           ],
         },
@@ -66,7 +66,7 @@ const post: BlogPost = {
         {
           question: "How much does a QR code menu cost?",
           answer:
-            "Prices vary by provider. ChargeM3 costs €60 per month before VAT, with no installation fee and a completely free 30-day trial. Signing a 2-year contract gives a 15% discount on the monthly price.",
+            "Prices vary by provider. ChargeM3 costs €49 per month before VAT, with no installation fee and a completely free 30-day trial. Signing a 2-year contract gives a 15% discount on the monthly price.",
         },
         {
           question: "Do I need special equipment for a QR code menu?",
@@ -100,7 +100,7 @@ const post: BlogPost = {
           heading: "Колко наистина струва менюто с QR код",
           paragraphs: [
             "Разходите попадат в три групи: абонамент, кодове и стойки за масите и времето, което отделяте за настройка. Някои доставчици начисляват и такса за инсталация или такси за устройство, затова питайте точно какво е включено, преди да сравнявате оферти.",
-            "За ориентир, ChargeM3 струва 60 евро на месец без ДДС, тоест 720 евро на година без ДДС. Няма такса за инсталация, първите 30 дни са напълно безплатни и не е нужна кредитна карта, за да започнете. При 2-годишен договор има 15% отстъпка от месечната цена.",
+            "За ориентир, ChargeM3 струва 49 евро на месец без ДДС, тоест 588 евро на година без ДДС. Няма такса за инсталация, първите 30 дни са напълно безплатни и не е нужна кредитна карта, за да започнете. При 2-годишен договор има 15% отстъпка от месечната цена.",
             "Тази цена покрива неограничен брой свързани работни станции, мобилни приложения за наблюдение и за приемане на поръчки, автоматичен облачен бекъп, автоматични обновявания, поддръжка 24/7, обучение на персонала и помощ при настройка на продуктовия каталог. Прибавете малките еднократни разходи, като печат на картончета с QR код или купуване на стойки, и час-два от вашето време.",
           ],
         },
@@ -146,7 +146,7 @@ const post: BlogPost = {
         {
           question: "Колко струва менюто с QR код?",
           answer:
-            "Цените се различават според доставчика. ChargeM3 струва 60 евро на месец без ДДС, без такса за инсталация и с напълно безплатен 30-дневен период. При 2-годишен договор има 15% отстъпка от месечната цена.",
+            "Цените се различават според доставчика. ChargeM3 струва 49 евро на месец без ДДС, без такса за инсталация и с напълно безплатен 30-дневен период. При 2-годишен договор има 15% отстъпка от месечната цена.",
         },
         {
           question: "Нужно ли ми е специално оборудване за менюто с QR код?",

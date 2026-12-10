@@ -52,7 +52,7 @@ const post: BlogPost = {
         {
           heading: "Typical pricing",
           paragraphs: [
-            "ChargeM3 offers one all-in-one plan: €60 per month before VAT, with the first 30 days completely free and no installation fee.",
+            "ChargeM3 offers one all-in-one plan: €49 per month before VAT, with the first 30 days completely free and no installation fee.",
             "The plan includes an unlimited number of connected workstations, a mobile app for monitoring and statistics, a mobile app for taking orders on the go, automatic cloud backup and database storage, automatic updates to the latest version, 24/7 support, staff training, guidance for setting up the product catalog, and remote access.",
             "Restaurants that sign a 2-year contract get a 15% discount on the monthly price.",
             "Physical QR stands or cards, reliable connectivity and staff devices are separate costs, so budget for them too.",
@@ -72,7 +72,7 @@ const post: BlogPost = {
         {
           question: "How much does it cost?",
           answer:
-            "€60 per month (before VAT), with no installation fee. Your first 30 days are completely free and no credit card is required to get started.",
+            "€49 per month (before VAT), with no installation fee. Your first 30 days are completely free and no credit card is required to get started.",
         },
         {
           question: "Is there really a free trial?",
@@ -148,7 +148,7 @@ const post: BlogPost = {
         {
           heading: "Типично ценообразуване",
           paragraphs: [
-            "ChargeM3 предлага един всеобхватен план: 60 евро на месец без ДДС, като първите 30 дни са напълно безплатни и без такса за инсталация.",
+            "ChargeM3 предлага един всеобхватен план: 49 евро на месец без ДДС, като първите 30 дни са напълно безплатни и без такса за инсталация.",
             "Планът включва неограничен брой свързани работни станции, мобилно приложение за наблюдение и статистика, мобилно приложение за приемане на поръчки в движение, автоматичен облачен бекъп и съхранение на база данни, автоматични обновявания до най-новата версия, поддръжка 24/7, обучение на персонала, помощ при настройка на продуктовия каталог и отдалечен достъп.",
             "Ресторанти, които сключат 2-годишен договор, получават 15% отстъпка от месечната цена.",
             "Физическите QR стойки или картички, надеждната мобилна връзка и устройствата за персонала са отделни разходи, затова ги включете в бюджета.",
@@ -168,7 +168,7 @@ const post: BlogPost = {
         {
           question: "Колко струва?",
           answer:
-            "60 евро на месец (без ДДС), без такса за инсталация. Първите 30 дни са напълно безплатни и не е необходима кредитна карта, за да започнете.",
+            "49 евро на месец (без ДДС), без такса за инсталация. Първите 30 дни са напълно безплатни и не е необходима кредитна карта, за да започнете.",
         },
         {
           question: "Наистина ли има безплатен пробен период?",

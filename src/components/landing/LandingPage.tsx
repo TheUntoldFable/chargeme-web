@@ -12,8 +12,8 @@ import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import ContactTabs from "./ContactTabs";
 import CalendlyBadge from "./CalendlyBadge";
-import LanguageSwitcher from "@/i18n/LanguageSwitcher";
-import { trackEvent } from "@/lib/analytics";
+import { SiteHeader, SiteFooter } from "./SiteChrome";
+import { keywordPagePath } from "@/lib/site";
 
 type Feature = {
   title: string;
@@ -369,7 +369,11 @@ function ParallaxPhoneHero() {
   );
 }
 
-function PricingSection() {
+export function PricingSection({
+  demoHref = "#demo",
+}: {
+  demoHref?: string;
+}) {
   const { t } = useTranslation();
   const ref = useRef<HTMLDivElement | null>(null);
   const [visible, setVisible] = useState<boolean>(false);
@@ -430,7 +434,7 @@ function PricingSection() {
 
               <div className="flex items-end gap-2 mb-1">
                 <span className="text-5xl sm:text-6xl font-extrabold text-white">
-                  €60
+                  €49
                 </span>
                 <span className="text-gray-400 text-lg mb-2">
                   {t("pricing.perMonth")}
@@ -441,7 +445,7 @@ function PricingSection() {
               </div>
 
               <a
-                href="#demo"
+                href={demoHref}
                 className="inline-flex items-center justify-center rounded-md bg-yellow-400 text-black font-semibold px-6 py-3 shadow-[0_0_0_1px_rgba(0,0,0,0.1)] hover:brightness-95 transition"
               >
                 {t("pricing.cta")}
@@ -582,7 +586,7 @@ function FaqItem({
   );
 }
 
-function FaqSection() {
+export function FaqSection() {
   const { t } = useTranslation();
   const items = t("faq.items", { returnObjects: true }) as FaqEntry[];
 
@@ -644,15 +648,6 @@ export default function Page() {
   const { t, i18n } = useTranslation();
   const lang = i18n.resolvedLanguage ?? i18n.language;
 
-  const navLinks = [
-    { key: "features", href: "#features" },
-    { key: "howItWorks", href: "#how-it-works" },
-    { key: "pricing", href: "#pricing" },
-    { key: "faq", href: "#faq" },
-    { key: "demo", href: "#demo" },
-    { key: "booking", href: "#booking" },
-  ];
-
   const ctaBenefits = t("ctaSection.benefits", {
     returnObjects: true,
   }) as string[];
@@ -660,40 +655,7 @@ export default function Page() {
   return (
     <main className="min-h-screen bg-black">
       <CalendlyBadge />
-      {/* Navbar */}
-      <header className="sticky top-0 z-50 bg-[#0c0c0d]/95 backdrop-blur border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-6 h-14 flex items-center justify-between">
-          {/* Brand */}
-          <Link href={`/${lang}`} className="flex items-center gap-2">
-            <Image
-              src="/chargeme-logo.png"
-              alt="ChargeMe"
-              width={209}
-              height={52}
-              className="h-6 w-auto"
-              priority
-            />
-          </Link>
-
-          {/* Center Nav */}
-          <nav className="hidden md:flex items-center gap-10">
-            {navLinks.map((item) => (
-              <a
-                key={item.key}
-                href={item.href}
-                className="text-[11px] tracking-widest text-gray-300 hover:text-yellow-400 transition"
-              >
-                {t(`nav.${item.key}`)}
-              </a>
-            ))}
-          </nav>
-
-          {/* Right: language switcher */}
-          <div className="flex items-center gap-4">
-            <LanguageSwitcher />
-          </div>
-        </div>
-      </header>
+      <SiteHeader onHome />
 
       {/* Scan. Order. Pay - Phone Showcase with parallax image */}
       <section className="relative py-16 px-6 bg-[#0d0d0d] border-b border-white/5">
@@ -879,6 +841,16 @@ export default function Page() {
               <FeatureCard key={i} feature={f} index={i} />
             ))}
           </div>
+
+          <p className="mt-10 text-center text-sm text-gray-400">
+            {t("features.learnMoreLead")}{" "}
+            <Link
+              href={keywordPagePath(lang === "bg" ? "bg" : "en")}
+              className="font-semibold text-yellow-400 hover:underline"
+            >
+              {t("features.learnMoreLink")}
+            </Link>
+          </p>
         </div>
       </section>
       {/* How It Works Section */}
@@ -1035,132 +1007,7 @@ export default function Page() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-[#0d0d0d] border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-8">
-            {/* Brand + blurb */}
-            <div>
-              <div className="flex items-center mb-3">
-                <Image
-                  src="/chargeme-logo.png"
-                  alt="ChargeMe"
-                  width={209}
-                  height={52}
-                  className="h-7 w-auto"
-                />
-              </div>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                {t("footer.blurb")}
-              </p>
-              <ul className="space-y-2 text-sm text-gray-300">
-                <li className="flex items-center gap-2">
-                  <svg
-                    viewBox="0 0 24 24"
-                    className="w-4 h-4 text-yellow-400"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                  >
-                    <path d="M4 4h16v16H4z" opacity="0" />
-                    <path d="M4 8l8 5 8-5" />
-                    <rect x="4" y="4" width="16" height="16" rx="2" />
-                  </svg>
-                  <a
-                    href="mailto:chargem3info@gmail.com"
-                    className="hover:text-yellow-400 transition"
-                    onClick={() => trackEvent("contact_click", { method: "email" })}
-                  >
-                    chargem3info@gmail.com
-                  </a>
-                </li>
-                <li className="flex items-center gap-2">
-                  <svg
-                    viewBox="0 0 24 24"
-                    className="w-4 h-4 text-yellow-400"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                  >
-                    <path d="M22 16.92V19a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3 5.18 2 2 0 0 1 5 3h2.09a2 2 0 0 1 2 1.72c.12.81.32 1.6.59 2.36a2 2 0 0 1-.45 2.11L8.09 10.91a16 16 0 0 0 5 5l1.72-1.14a2 2 0 0 1 2.11-.45c.76.27 1.55.47 2.36.59A2 2 0 0 1 22 16.92z" />
-                  </svg>
-                  <a
-                    href="tel:+359884011730"
-                    className="hover:text-yellow-400 transition"
-                    onClick={() => trackEvent("contact_click", { method: "phone" })}
-                  >
-                    +359 88 401 1730
-                  </a>
-                </li>
-                <li className="flex items-center gap-2">
-                  <svg
-                    viewBox="0 0 24 24"
-                    className="w-4 h-4 text-yellow-400"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                  >
-                    <path d="M12 21s-6-4.35-6-10a6 6 0 1 1 12 0c0 5.65-6 10-6 10z" />
-                    <circle cx="12" cy="11" r="2" />
-                  </svg>
-                  Sofia, Bulgaria
-                </li>
-              </ul>
-            </div>
-
-            {/* Quick links to on-page sections */}
-            <div className="md:text-right">
-              <div className="text-white font-semibold mb-3">
-                {t("footer.quickLinks.title")}
-              </div>
-              <ul className="space-y-2 text-sm text-gray-300">
-                <li>
-                  <a href="#features" className="hover:text-yellow-400">
-                    {t("footer.quickLinks.features")}
-                  </a>
-                </li>
-                <li>
-                  <a href="#how-it-works" className="hover:text-yellow-400">
-                    {t("footer.quickLinks.howItWorks")}
-                  </a>
-                </li>
-                <li>
-                  <a href="#pricing" className="hover:text-yellow-400">
-                    {t("footer.quickLinks.pricing")}
-                  </a>
-                </li>
-                <li>
-                  <a href="#faq" className="hover:text-yellow-400">
-                    {t("footer.quickLinks.faq")}
-                  </a>
-                </li>
-                <li>
-                  <a href="#demo" className="hover:text-yellow-400">
-                    {t("footer.quickLinks.demo")}
-                  </a>
-                </li>
-                <li>
-                  <a href="#booking" className="hover:text-yellow-400">
-                    {t("footer.quickLinks.booking")}
-                  </a>
-                </li>
-                <li>
-                  <Link
-                    href={`/${lang}/blog`}
-                    className="hover:text-yellow-400"
-                  >
-                    {t("footer.quickLinks.blog")}
-                  </Link>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="border-t border-white/10 pt-6 text-center text-sm text-gray-500">
-            {t("footer.copyright")}
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </main>
   );
 }
